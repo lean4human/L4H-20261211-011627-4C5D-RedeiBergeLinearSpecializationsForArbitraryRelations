@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-011627-4C5D-RedeiBergeLinearSpecializationsForArbitraryRelations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer \\(n\\), write \\([n]=\\{1,\\ldots,n\\}\\) and \\([0]=\\varnothing\\). In the real vector space \\(\\mathrm{QSym}_n\\) of homogeneous quasisymmetric functions of degree \\(n\\), Gessel's fundamental basis element \\(F_{n,S}\\), for \\(S\\subseteq[n-1]\\), is the sum of \\(x_{i_1}\\cdots x_{i_n}\\) over all positive indices \\(i_1\\le\\cdots\\le i_n\\) with \\(i_j<i_{j+1}\\) for each \\(j\\in S\\).\n\nFor a relation \\(R\\subseteq[n]\\times[n]\\) and a permutation \\(\\sigma\\in\\mathfrak S_n\\), define\n\\[\n\\operatorname{Des}_R(\\sigma)=\\{j\\in[n-1]:(\\sigma_j,\\sigma_{j+1})\\in R\\},\n\\qquad\nU_R=\\sum_{\\sigma\\in\\mathfrak S_n}F_{n,\\operatorname{Des}_R(\\sigma)}.\n\\]\n\nClassify the families of real-linear maps \\(L_n\\colon\\mathrm{QSym}_n\\to\\mathbb R[t]\\) specified by weights \\(L_n(F_{n,S})=w_{n,S}(t)\\) of degree at most \\(n\\), with \\(L_1(F_{1,\\varnothing})=t\\), such that for every \\(n\\ge1\\) and every relation \\(R\\subseteq[n]\\times[n]\\) the image\n\\[\nL_n(U_R)=\\sum_{\\sigma\\in\\mathfrak S_n}w_{n,\\operatorname{Des}_R(\\sigma)}(t)\n\\]\nis zero or has nonnegative coefficients and only real zeros.\n\nThe Lean formulation asks for a classification by polynomial sign conditions. For each degree, give a finite disjunction of finite conjunctions of weak or strict sign inequalities on rational polynomials in the real coefficients of the weights. The conditions must hold exactly for the admissible choices of weights, including the degree-one normalization.",
+          "title": "Linear specializations of Rédei–Berge functions for arbitrary relations",
+          "value": "The question asks exactly which choices of weights on the fundamental basis give nonnegative, real-rooted images across the entire family of relation descent functions, allowing zero images."
+        },
+        "zh": {
+          "statement": "对每个正整数 \\(n\\)，记 \\([n]=\\{1,\\ldots,n\\}\\)，并记 \\([0]=\\varnothing\\)。在 \\(n\\) 次齐次拟对称函数的实向量空间 \\(\\mathrm{QSym}_n\\) 中，对 \\(S\\subseteq[n-1]\\)，Gessel 基本基元素 \\(F_{n,S}\\) 定义为对满足 \\(i_1\\le\\cdots\\le i_n\\) 且每个 \\(j\\in S\\) 都有 \\(i_j<i_{j+1}\\) 的正整数指标，将单项式 \\(x_{i_1}\\cdots x_{i_n}\\) 求和。\n\n对任意关系 \\(R\\subseteq[n]\\times[n]\\) 和排列 \\(\\sigma\\in\\mathfrak S_n\\)，定义\n\\[\n\\operatorname{Des}_R(\\sigma)=\\{j\\in[n-1]:(\\sigma_j,\\sigma_{j+1})\\in R\\},\n\\qquad\nU_R=\\sum_{\\sigma\\in\\mathfrak S_n}F_{n,\\operatorname{Des}_R(\\sigma)}.\n\\]\n\n分类所有满足下列条件的实线性映射族 \\(L_n\\colon\\mathrm{QSym}_n\\to\\mathbb R[t]\\)。对每个基本基元素，权重 \\(L_n(F_{n,S})=w_{n,S}(t)\\) 的次数至多为 \\(n\\)，并且 \\(L_1(F_{1,\\varnothing})=t\\)。对每个 \\(n\\ge1\\) 及每个关系 \\(R\\subseteq[n]\\times[n]\\)，像\n\\[\nL_n(U_R)=\\sum_{\\sigma\\in\\mathfrak S_n}w_{n,\\operatorname{Des}_R(\\sigma)}(t)\n\\]\n或者为零多项式，或者系数全非负且所有零点均为实数。\n\nLean 表述采用多项式符号条件给出分类。对每个次数，以权重的实系数为变量，给出有限组有理系数多项式的严格或非严格符号不等式。每组取合取，各组之间取析取。所得条件须对所有允许的权重选择恰好成立，并包含一次情形的归一化。",
+          "title": "任意二元关系的 Rédei–Berge 函数的线性特化分类",
+          "value": "本题要求完整判定基本基上的哪些权重能使整个关系下降函数族的像具有非负系数和实根，并允许零像。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Per Alexandersson",
+          "Leonardo Saud Maia Leite"
+        ],
+        "locator": "Section 6.4, Question 6.7, the classification for Rédei–Berge functions of arbitrary relations, printed page 29. See Sections 6.1 and 6.3 for the definitions on printed pages 25 and 27.",
+        "path": "README.md",
+        "prior_credit": "Per Alexandersson and Leonardo Saud Maia Leite posed the classification. Section 6.3 credits Darij Grinberg and Richard P. Stanley for the Rédei–Berge function and uses Gessel's fundamental basis from Section 6.1.",
+        "revision": "8aa836bca4fd9a07c1d918fa145e39f27ee38004",
+        "sha256": "805cb47cf19ba8d57d711ea1177a05c6a039c3800c3077974731f716386121c0"
+      },
+      "state": "preparing",
+      "target_digest": "5179d5051d757e95b1e2bc10636d6a7132782047634749d9b142a5b1c12bc52d"
+    }
+  }
 }
